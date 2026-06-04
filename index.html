@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel do Cliente - Oficina Mecânica</title>
+<link rel="stylesheet" href="area-do-cliente.css">
+</head>
+
+<body>
+<nav>
+<h2>Área do Cliente</h2>
+<ul>
+<li><a href="#cadastro">Meu Cadastro</a></li>
+<li><a href="#veiculos">Meus Veículos</a></li>
+<li><a href="#novo-agendamento">Agendar Serviço</a></li>
+<li><a href="#meus-agendamentos">Histórico / Agendamentos</a></li>
+</ul>
+</nav>
+
+<main>
+
+<section id="cadastro">
+<h1>Informações Cadastrais e Endereço</h1>
+<form action="#" method="POST">
+<h3>Dados Pessoais</h3>
+                
+<div>
+<label for="nome_completo">Nome Completo (nome_completo)</label>
+<input type="text" id="nome_completo" value="João Silva de Souza" required maxlength="150">
+</div>
+                
+<div>
+<label for="email">E-mail (email)</label>
+<input type="email" id="email" value="joao.silva@email.com" required maxlength="150">
+</div>
+                
+<div>
+<label for="cpf">CPF (cpf)</label>
+<input type="text" id="cpf" value="12345678901" required maxlength="11" placeholder="Apenas números">
+</div>
+                
+<div>
+<label for="telefone">Telefone (telefone)</label>
+<input type="text" id="telefone" value="(11) 99999-9999" required maxlength="20">
+</div>
+                
+<div>
+<label for="data_nascimento">Data de Nascimento (data_nascimento)</label>
+<input type="date" id="data_nascimento" value="1990-05-15">
+</div>
+
+<hr>
+<h3>Endereço</h3>
+                
+<div>
+<label for="cep">CEP (cep)</label>
+<input type="text" id="cep" value="01001000" required maxlength="8" placeholder="Apenas números">
+</div>
+                
+<div>
+<label for="logradouro">Logradouro (logradouro)</label>
+<input type="text" id="logradouro" value="Praça da Sé" required maxlength="150">
+</div>
+                
+<div>
+<label for="bairro">Bairro (bairro)</label>
+<input type="text" id="bairro" value="Sé" required maxlength="100">
+</div>
+                
+ <div>
+<label for="cidade">Cidade (cidade)</label>
+<input type="text" id="cidade" value="São Paulo" required maxlength="100">
+</div>
+                
+<div>
+<label for="uf">UF (uf)</label> 
+<input type="text" id="uf" value="SP" required maxlength="2">
+</div>
+                
+ <div>
+<label for="numero">Nº (numero)</label>
+<input type="text" id="numero" value="100" required maxlength="10">
+</div>
+                
+<div>
+<label for="complemento">Compl. (complemento)</label>
+<input type="text" id="complemento" value="Apto 42" maxlength="100">
+</div>
+
+<button type="submit">Salvar alterações</button>
+</form>
+</section>
+
+<hr>
+
+<section id="veiculos">
+<h1>Meus Veículos Cadastrados</h1>
+            
+<table>
+<thead>
+<tr>
+<th>Placa</th>
+<th>Marca / Modelo</th>
+<th>Ano Fab / Mod</th>
+<th>Combustível</th>
+<th>Status de Cadastro</th>  
+<th><br></th>
+</tr>
+</thead>
+        
+<tbody>
+<tr>
+<td><strong>ABC1D23</strong></td>
+<td>Volkswagen Gol (1.0 MSI)</td>
+<td>2020 / 2021</td>
+<td>Flex</td>
+<td>Completo</td>
+<td></td>
+</tr>
+
+<tr>
+<td><strong>XYZ9876</strong></td>
+<td>Chevrolet Onix (LTZ)</td>
+<td>2018 / 2018</td>
+<td>Flex</td>
+<td>Incompleto</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+<h3>Adicionar Novo Veículo</h3>
+            
+<form action="#" method="POST">
+
+<div>
+<label for="id_marca">Marca (id_marca)</label>
+<select id="id_marca" required>
+<option value="">Selecione...</option>
+<option value="1">Volkswagen</option>
+<option value="2">Chevrolet</option>
+<option value="3">Fiat</option>
+</select>
+</div>
+                
+<div>
+<label for="id_modelo">Modelo (id_modelo)</label>
+<select id="id_modelo" required>
+<option value="">Selecione...</option>
+<option value="1">Gol - 1.0 MSI (Flex)</option>
+<option value="2">Onix - LTZ (Flex)</option>
+</select>
+</div>
+                
+<div>
+<label for="placa">Placa (placa)</label>
+<input type="text" id="placa" placeholder="ABC1D23" required pattern="^[A-Z0-9]{7}$" title="7 caracteres alfanuméricos">
+</div>
+                
+<div>
+<label for="ano_fabricacao">Ano Fabricação (ano_fabricacao)</label>
+<input type="number" id="ano_fabricacao" min="1900" placeholder="Ex: 2020" required>
+</div>
+                
+<div>
+<label for="ano_modelo">Ano Modelo (ano_modelo)</label>
+<input type="number" id="ano_modelo" min="1900" placeholder="Ex: 2021" required>
+</div>
+<div>
+<label for="cor">Cor (cor)</label>
+<input type="text" id="cor" placeholder="Ex: Preto">
+</div>
+                
+<div>
+<label for="chassi">Chassi (chassi)</label>
+<input type="text" id="chassi" maxlength="17" placeholder="Opcional (17 caracteres)">
+</div>
+                
+<div>
+<label for="renavam">Renavam (renavam)</label>
+    <input type="text" id="renavam" maxlength="11" placeholder="Opcional (11 caracteres)">
+</div>
+                
+<button type="submit">Cadastrar Veículo</button>
+</form>
+</section>
+
+<hr>
+
+<section id="novo-agendamento">
+<h1>Solicitar Novo Agendamento</h1>
+<form action="#" method="POST">
+
+<div>
+<label for="id_veiculo">Selecione seu Veículo (id_veiculo)</label>
+<select id="id_veiculo" required>
+<option value="">Escolha...</option>
+<option value="1">Gol [ABC1D23]</option>
+<option value="2">Onix [XYZ9876]</option>
+</select>
+</div>
+    
+<div>
+<label for="id_servico">Serviço Desejado (id_servico)</label>
+<select id="id_servico" required>
+<option value="">Escolha...</option>
+<option value="1">Troca de Óleo e Filtros (Mecânica Geral) - R$ 150,00</option>
+<option value="2">Revisão do Sistema de Freios (Suspensão e Freios) - R$ 350,00</option>
+<option value="3">Diagnóstico Computadorizado (Diagnóstico) - R$ 200,00</option>
+</select>
+</div>
+                
+<div>
+<label for="data_hora_inicio">Data e Hora Pretendida (data_hora_inicio)</label>
+<input type="datetime-local" id="data_hora_inicio" required>
+</div>
+
+<div>
+<label for="observacoes">Observações / Sintomas do veículo (observacoes)</label>
+<textarea id="observacoes" rows="4" placeholder="Descreva aqui se o carro apresenta algum barulho..."></textarea>
+</div>
+                
+<button type="submit">Confirmar Agendamento</button>
+</form>
+    </section>
+
+<hr>
+
+<section id="meus-agendamentos">
+    <h1>Meus Agendamentos</h1>
+            
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Data/Hora</th>
+<th>Veículo</th>
+<th>Serviço</th>
+<th>Duração Est.</th>
+<th>Situação</th>
+<th>Ações</th>
+</tr>
+</thead>
+    
+<tbody>
+<tr>
+<td>#1024</td>
+ <td>26/05/2026 09:00</td>
+<td>Gol (ABC1D23)</td>
+<td>Troca de Óleo</td>
+<td>60 min</td>
+<td>Confirmado</td>
+<td><button type="button">Cancelar</button></td>
+</tr>
+        
+<tr>
+<td>#1012</td>
+<td>15/05/2026 14:00</td>
+    <td>Onix (XYZ9876)</td>
+ <td>Diagnóstico Computadorizado</td>
+    <td>90 min</td>
+    <td>Concluído</td>
+        <td>-</td>
+     </tr>
+        
+    <tr>
+ <td>#0985</td>
+<td>10/05/2026 10:30</td>
+<td>Gol (ABC1D23)</td>
+<td>Revisão de Freios</td>
+<td>120 min</td>
+<td>Cancelado</td>
+<td>Cancelado em 09/05</td>
+</tr>
+    </tbody>
+</table>
+</section>
+
+</main>
+
+</body>
+</html>
